@@ -1,7 +1,7 @@
 {
   "id": "note-named-attachments",
   "name": "Note-named attachments",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAppVersion": "1.5.7",
   "description": "Adds an attachment location that saves files in a sibling folder with the same name as the current note.",
   "author": "MSchmidt",
